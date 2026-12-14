@@ -263,7 +263,7 @@
     </g>
 
     <!-- Bottom Tag Chips -->
-    <text x="480" y="321" text-anchor="middle" font-family="'Consolas', 'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.6" fill="#7DD3FC" fill-opacity="0.88">FAST  •  FREE  •  OPEN-SOURCE  •  FAKE-TLS READY</text>
+    <text x="480" y="321" text-anchor="middle" font-family="'Consolas', 'JetBrains Mono', monospace" font-size="12" font-weight="700" letter-spacing="2.6" fill="#7DD3FC" fill-opacity="0.88">FAST  •  FREE  •  LIGHTWEIGHT  •  FAKE-TLS READY</text>
 
     <!-- Corner Tech Brackets -->
     <path d="M 24 44 L 24 24 L 44 24" stroke="#19E6D2" stroke-opacity="0.55" stroke-width="2" stroke-linecap="round"/>

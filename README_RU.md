@@ -4,10 +4,10 @@
 
 <br />
 
-<h3>Быстрый, открытый и кроссплатформенный сборщик Telegram MTProto-прокси с Turbo Scan, Smart Connect и тестом скорости</h3>
+<h3>Быстрый, бесплатный и кроссплатформенный клиент для поиска, проверки и подключения к Telegram MTProto-прокси</h3>
 
 <p>
-  <a href="https://github.com/oryxcloudio/oryx-proxy/releases">
+  <a href="https://github.com/oryxcloudio/Oryx-Proxy/releases">
     <img src="https://img.shields.io/badge/DOWNLOAD-v3.3.3%20RELEASE-19E6D2?style=for-the-badge&logo=github&logoColor=040B16" alt="Download v3.3.3" />
   </a>
   <a href="https://t.me/Oryxpln">
@@ -17,9 +17,9 @@
     <img src="https://img.shields.io/badge/YOUTUBE-@ORYXCLOUD-FF0033?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
   <br />
-  <img src="https://img.shields.io/badge/WINDOWS-v3.3.3%20C%2B%2B-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows v3.3.3" />
+  <img src="https://img.shields.io/badge/WINDOWS-v3.3.3%20EXE-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows v3.3.3" />
   <img src="https://img.shields.io/badge/ANDROID-v3.3.3%20APK-3DDC84?style=for-the-badge&logo=android&logoColor=040B16" alt="Android v3.3.3" />
-  <img src="https://img.shields.io/badge/LICENSE-MIT-7A5CFF?style=for-the-badge" alt="MIT License" />
+  <img src="https://img.shields.io/badge/FREE-100%25%20FOREVER-7A5CFF?style=for-the-badge" alt="100% Free" />
 </p>
 
 <p>
@@ -42,20 +42,22 @@
 
 <br />
 
-## ✨ Возможности
+## Возможности
 
-- **Turbo Scan и Smart Connect:** многопоточный сбор и проверка прокси (14 воркеров) с дедупликацией подсетей `/24` и подключением в один клик.
-- **Определение Fake-TLS и рейтинг (`A+` / `A` / `B`):** автоматическая проверка секретов Fake-TLS и фильтрация нерабочих серверов.
+- **Turbo Scan и Smart Connect:** многопоточный сбор и проверка прокси с подключением в один клик к самому быстрому серверу.
+- **Определение Fake-TLS и рейтинг (`A+` / `A` / `B`):** автоматическая проверка прокси и фильтрация нерабочих серверов.
 - **Встроенный тест скорости прокси:** измерение пинга, джиттера, потери пакетов, живой график и расчёт примерной скорости загрузки в Telegram (MB/s).
 - **Космический интерфейс:** анимированный фон галактики, 4 неоновых акцента (**Cyan / Violet / Emerald / Crimson**), компактный режим, QR-коды и локализация (RU / EN / FA).
-- **Windows и Android:** нативный C++17 клиент для Windows (трей и автозапуск) и современное приложение Jetpack Compose для Android.
+- **Windows и Android:** портативное приложение для Windows (трей и автозапуск) и лёгкое приложение для Android.
 
-## 📥 Платформы (`v3.3.3`)
+## Скачать (`v3.3.3`)
 
-| Операционная система | Релиз | Папка |
+Скачайте последнюю версию на странице [Releases](https://github.com/oryxcloudio/Oryx-Proxy/releases):
+
+| Операционная система | Файл (`v3.3.3`) | Описание |
 |---|---|---|
-| 🪟 Windows (PC) | `OryxProxy-Windows-v3.3.3.exe` | `Windows/` |
-| 🤖 Android | `OryxProxy-Android-v3.3.3.apk` | `Android/` |
+| Windows (PC) | `OryxProxy-Windows-v3.3.3.exe` | Портативная версия без установки |
+| Android (7.0+) | `OryxProxy-Android-v3.3.3.apk` | Прямая установка APK |
 
 <br />
 
@@ -71,13 +73,15 @@
 
 <br />
 
-## 💰 Поддержка проекта
+## Поддержка проекта
 
 | Сеть | Адрес кошелька |
 |---|---|
 | **TRX (TRON / TRC20)** | `TRHTMgUp35azwYKB3HUfYSpUUWUZMeutgf` |
 | **TON (GRAM)** | `UQA-cwhNE5ErWmnctjCF0ktdtZMM1PmK5m4v8fehWAkmgjkR` |
 
-## 📄 Лицензия
+---
 
-Проект распространяется по лицензии [MIT](LICENSE).
+<div align="center">
+  <sub>© Oryx Cloud — All Rights Reserved.</sub>
+</div>
