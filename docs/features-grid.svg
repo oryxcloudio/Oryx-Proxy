@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="216" viewBox="0 0 960 216" fill="none">
+  <defs>
+    <linearGradient id="c1Top" x1="0" y1="0" x2="222" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#27C8FF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#27C8FF" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#27C8FF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="c2Top" x1="0" y1="0" x2="222" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19E6D2" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#19E6D2" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#19E6D2" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="c3Top" x1="0" y1="0" x2="222" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#00E676" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00E676" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#00E676" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="c4Top" x1="0" y1="0" x2="222" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="200" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#09182D"/>
+      <stop offset="100%" stop-color="#040B16"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    .p1 { animation: pulseBorder 3.6s ease-in-out infinite; }
+    .p2 { animation: pulseBorder 3.6s ease-in-out infinite; animation-delay: -0.9s; }
+    .p3 { animation: pulseBorder 3.6s ease-in-out infinite; animation-delay: -1.8s; }
+    .p4 { animation: pulseBorder 3.6s ease-in-out infinite; animation-delay: -2.7s; }
+    .ic1 { animation: iconBob 3.8s ease-in-out infinite; }
+    .ic2 { animation: iconBob 3.8s ease-in-out infinite; animation-delay: -0.95s; }
+    .ic3 { animation: iconBob 3.8s ease-in-out infinite; animation-delay: -1.9s; }
+    .ic4 { animation: iconBob 3.8s ease-in-out infinite; animation-delay: -2.85s; }
+    @keyframes pulseBorder { 0%, 100% { opacity: 0.48; } 50% { opacity: 1; } }
+    @keyframes iconBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-3px); } }
+  </style>
+
+  <!-- Card 1: Turbo Scan -->
+  <g transform="translate(8, 8)">
+    <rect x="0" y="0" width="224" height="200" rx="18" fill="url(#cardBg)" stroke="#27C8FF" stroke-opacity="0.34" stroke-width="1.3"/>
+    <rect x="16" y="1" width="192" height="2.5" rx="1.2" fill="url(#c1Top)" class="p1"/>
+    <g class="ic1">
+      <circle cx="112" cy="48" r="24" fill="#27C8FF" fill-opacity="0.14" stroke="#27C8FF" stroke-opacity="0.45" stroke-width="1.2"/>
+      <path d="M115 34 L102 50 H111 L109 62 L122 46 H113 Z" fill="#27C8FF"/>
+    </g>
+    <text x="112" y="98" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1" fill="#F8FAFC">TURBO SCAN</text>
+    <text x="112" y="121" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.2" fill="#9EB4CC">14-worker parallel ping</text>
+    <text x="112" y="137" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.2" fill="#9EB4CC">with /24 subnet dedup</text>
+    <rect x="46" y="158" width="132" height="24" rx="12" fill="#27C8FF" fill-opacity="0.14" stroke="#27C8FF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="112" y="174" text-anchor="middle" font-family="'Consolas', monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#27C8FF">SMART CONNECT</text>
+  </g>
+
+  <!-- Card 2: Fake-TLS & Health Grades -->
+  <g transform="translate(248, 8)">
+    <rect x="0" y="0" width="224" height="200" rx="18" fill="url(#cardBg)" stroke="#19E6D2" stroke-opacity="0.34" stroke-width="1.3"/>
+    <rect x="16" y="1" width="192" height="2.5" rx="1.2" fill="url(#c2Top)" class="p2"/>
+    <g class="ic2">
+      <circle cx="112" cy="48" r="24" fill="#19E6D2" fill-opacity="0.14" stroke="#19E6D2" stroke-opacity="0.45" stroke-width="1.2"/>
+      <path d="M112 34 L124 39 V48 C124 55.5 118.8 61.5 112 64 C105.2 61.5 100 55.5 100 48 V39 Z" fill="none" stroke="#19E6D2" stroke-width="2.2" stroke-linejoin="round"/>
+      <path d="M107 49 L110.5 52.5 L117.5 45" fill="none" stroke="#19E6D2" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="112" y="98" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1" fill="#F8FAFC">FAKE-TLS &amp; GRADES</text>
+    <text x="112" y="121" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.2" fill="#9EB4CC">Auto Fake-TLS detection</text>
+    <text x="112" y="137" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.2" fill="#9EB4CC">&amp; live A+ / A / B badges</text>
+    <rect x="46" y="158" width="132" height="24" rx="12" fill="#19E6D2" fill-opacity="0.14" stroke="#19E6D2" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="112" y="174" text-anchor="middle" font-family="'Consolas', monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#19E6D2">AUTO-FILTERED</text>
+  </g>
+
+  <!-- Card 3: Speed Test & Estimator -->
+  <g transform="translate(488, 8)">
+    <rect x="0" y="0" width="224" height="200" rx="18" fill="url(#cardBg)" stroke="#00E676" stroke-opacity="0.34" stroke-width="1.3"/>
+    <rect x="16" y="1" width="192" height="2.5" rx="1.2" fill="url(#c3Top)" class="p3"/>
+    <g class="ic3">
+      <circle cx="112" cy="48" r="24" fill="#00E676" fill-opacity="0.14" stroke="#00E676" stroke-opacity="0.45" stroke-width="1.2"/>
+      <path d="M99 54 A14 14 0 1 1 125 54" fill="none" stroke="#00E676" stroke-width="2.2" stroke-linecap="round"/>
+      <line x1="112" y1="51" x2="120" y2="41" stroke="#00E676" stroke-width="2.2" stroke-linecap="round"/>
+      <circle cx="112" cy="51" r="2.6" fill="#00E676"/>
+    </g>
+    <text x="112" y="98" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1" fill="#F8FAFC">SPEED ANALYZER</text>
+    <text x="112" y="121" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.2" fill="#9EB4CC">Ping, jitter, packet loss</text>
+    <text x="112" y="137" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.2" fill="#9EB4CC">&amp; Telegram MB/s estimate</text>
+    <rect x="46" y="158" width="132" height="24" rx="12" fill="#00E676" fill-opacity="0.14" stroke="#00E676" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="112" y="174" text-anchor="middle" font-family="'Consolas', monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#00E676">LIVE PING GRAPH</text>
+  </g>
+
+  <!-- Card 4: Cross-Platform Native -->
+  <g transform="translate(728, 8)">
+    <rect x="0" y="0" width="224" height="200" rx="18" fill="url(#cardBg)" stroke="#A855F7" stroke-opacity="0.34" stroke-width="1.3"/>
+    <rect x="16" y="1" width="192" height="2.5" rx="1.2" fill="url(#c4Top)" class="p4"/>
+    <g class="ic4">
+      <circle cx="112" cy="48" r="24" fill="#A855F7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1.2"/>
+      <rect x="98" y="38" width="20" height="14" rx="2.5" fill="none" stroke="#A855F7" stroke-width="2"/>
+      <line x1="103" y1="56" x2="113" y2="56" stroke="#A855F7" stroke-width="2" stroke-linecap="round"/>
+      <rect x="116" y="42" width="10" height="17" rx="2" fill="#09182D" stroke="#A855F7" stroke-width="2"/>
+    </g>
+    <text x="112" y="98" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="800" letter-spacing="1" fill="#F8FAFC">WIN &amp; ANDROID</text>
+    <text x="112" y="121" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.2" fill="#9EB4CC">Native C++ Win32 + Tray</text>
+    <text x="112" y="137" text-anchor="middle" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.2" fill="#9EB4CC">&amp; Jetpack Compose + QR</text>
+    <rect x="46" y="158" width="132" height="24" rx="12" fill="#A855F7" fill-opacity="0.14" stroke="#A855F7" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="112" y="174" text-anchor="middle" font-family="'Consolas', monospace" font-size="10.5" font-weight="700" letter-spacing="1" fill="#C084FC">v3.3.3 RELEASE</text>
+  </g>
+</svg>

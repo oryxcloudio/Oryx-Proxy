@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+<meta charset="utf-8">
+<title>Galaxy Background</title>
+<meta name="claude:search" content="A widescreen 16:9 animated galaxy background. Teal and blue nebula clouds drift slowly over a twinkling starfield with occasional shooting stars on a black space backdrop. Think cosmic wallpaper, space-themed story backdrop or live starfield.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<style>
+:root{color-scheme:dark;--teal:#19e6d2;--cyan:#27c8ff;--cobalt:#2f6bff;--violet:#7a5cff;--mist:#cfefff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;height:100%;background:#000;display:grid;place-items:center;overflow:hidden}
+.stage{--px:0;--py:0;position:fixed;inset:0;width:100vw;height:100vh;container-type:size;overflow:hidden;isolation:isolate;background:radial-gradient(110% 70% at 50% 42%,#03101c,#000 72%)}
+.layer{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.neb{position:absolute;width:95cqw;height:62cqw;mix-blend-mode:screen;opacity:.85;pointer-events:none;-webkit-mask:radial-gradient(closest-side,#000 15%,transparent 100%);mask:radial-gradient(closest-side,#000 15%,transparent 100%);animation:drift 46s ease-in-out infinite alternate}
+.neb.a{left:-24cqw;top:-24cqw;filter:url(#cloudA)}
+.neb.b{right:-28cqw;bottom:-22cqw;filter:url(#cloudB);animation-delay:-20s}
+#stars{translate:calc(var(--px)*1cqw) calc(var(--py)*1cqw);scale:1.04}
+.vig{background:radial-gradient(125% 92% at 50% 45%,transparent 52%,rgba(0,0,0,.72))}
+@keyframes drift{to{transform:translate3d(7cqw,5cqw,0) scale(1.1)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="cloudA" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".006 .011" numOctaves="5" seed="11"/><feColorMatrix values="0 0 0 0 .06  0 0 0 0 .82  0 0 0 0 .8  3.4 0 0 0 -1.5"/></filter>
+<filter id="cloudB" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".007 .01" numOctaves="5" seed="4"/><feColorMatrix values="0 0 0 0 .1  0 0 0 0 .62  0 0 0 0 .95  3.4 0 0 0 -1.5"/></filter>
+</defs></svg>
+<main class="stage">
+  <div class="neb a"></div>
+  <div class="neb b"></div>
+  <canvas id="stars" class="layer"></canvas>
+  <div class="layer vig"></div>
+</main>
+<script>
+(()=>{
+const st=document.querySelector('.stage'),cv=document.getElementById('stars'),c=cv.getContext('2d');
+const D=Math.min(devicePixelRatio||1,2),cols=['255,255,255','165,238,255','90,225,210','125,165,255'];
+const rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let W=0,H=0,S=[],M=[];
+function fit(){const r=st.getBoundingClientRect();W=r.width;H=r.height;cv.width=W*D;cv.height=H*D;c.setTransform(D,0,0,D,0,0);
+  S=Array.from({length:Math.round(W*H/1400)},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()**3*1.7+.3,p:Math.random()*6.28,s:.4+Math.random()*1.6,c:cols[Math.random()*4|0]}));}
+function draw(t){
+  c.clearRect(0,0,W,H);
+  for(const s of S){
+    const a=.35+.65*Math.abs(Math.sin(s.p+t*.001*s.s));
+    c.fillStyle=`rgba(${s.c},${a})`;c.beginPath();c.arc(s.x,s.y,s.r,0,6.283);c.fill();
+    if(s.r>1.4){c.strokeStyle=`rgba(${s.c},${a*.5})`;c.lineWidth=.6;c.beginPath();c.moveTo(s.x-s.r*5,s.y);c.lineTo(s.x+s.r*5,s.y);c.moveTo(s.x,s.y-s.r*5);c.lineTo(s.x,s.y+s.r*5);c.stroke();}
+  }
+  if(!rm&&Math.random()<.004&&M.length<2)M.push({x:W*(.25+Math.random()*.75),y:-10,vx:-(2.5+Math.random()*2),vy:4+Math.random()*2.5,l:1});
+  M=M.filter(m=>{
+    m.x+=m.vx;m.y+=m.vy;m.l-=.008;
+    const g=c.createLinearGradient(m.x,m.y,m.x-m.vx*14,m.y-m.vy*14);
+    g.addColorStop(0,`rgba(200,250,255,${Math.max(m.l,0)})`);g.addColorStop(1,'rgba(39,200,255,0)');
+    c.strokeStyle=g;c.lineWidth=1.6;c.beginPath();c.moveTo(m.x,m.y);c.lineTo(m.x-m.vx*14,m.y-m.vy*14);c.stroke();
+    return m.l>0&&m.y<H;
+  });
+  if(!rm)requestAnimationFrame(draw);
+}
+new ResizeObserver(()=>{fit();if(rm)draw(0);}).observe(st);
+fit();requestAnimationFrame(draw);
+if(!rm)st.addEventListener('pointermove',e=>{const r=st.getBoundingClientRect();st.style.setProperty('--px',((e.clientX-r.left)/r.width-.5)*2);st.style.setProperty('--py',((e.clientY-r.top)/r.height-.5)*2);});
+})();
+</script>
+</body>
+</html>
