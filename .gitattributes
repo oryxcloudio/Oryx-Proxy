@@ -1,5 +1,6 @@
+platforms/* linguist-vendored
 docs/showcase.svg linguist-documentation=false linguist-generated=false linguist-detectable=true linguist-language=C++
 docs/hero-banner.svg linguist-documentation=false linguist-generated=false linguist-detectable=true linguist-language=Kotlin
-docs/support-banner.svg linguist-documentation=false linguist-generated=false linguist-detectable=true linguist-language=Kotlin
-docs/features-grid.svg linguist-documentation=false linguist-generated=false linguist-detectable=true linguist-language=HTML
-docs/workflow-pipeline.svg linguist-documentation=false linguist-generated=false linguist-detectable=true linguist-language=Batchfile
+docs/features-grid.svg linguist-documentation=false linguist-generated=false linguist-detectable=true linguist-language=Swift
+docs/workflow-pipeline.svg linguist-documentation=false linguist-generated=false linguist-detectable=true linguist-language=Swift
+docs/support-banner.svg linguist-documentation=false linguist-generated=false linguist-detectable=true linguist-language=Shell
